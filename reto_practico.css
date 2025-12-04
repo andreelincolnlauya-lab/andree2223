@@ -1,0 +1,101 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* A. 6 cajas */
+.contenedor-6 {
+    display: flex;
+    gap: 10px;
+}
+
+.caja {
+    padding: 20px;
+    background: lightblue;
+    border: 2px solid #333;
+}
+
+.a { background: #ff9999; }
+.b { background: #ffcc99; }
+.c { background: #ffff99; }
+.d { background: #ccff99; }
+.e { background: #99ffcc; }
+.f { background: #99ccff; }
+
+/* B. flex-direction */
+.row-demo {
+    display: flex;
+}
+
+.column-demo {
+    display: flex;
+    flex-direction: column;
+}
+
+/* C. wrap */
+.wrap-demo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 200px;
+    border: 1px solid #333;
+}
+
+/* justify-content */
+.justify-demo {
+    display:flex;
+    justify-content: space-around;
+}
+
+/* align-items */
+.align-demo {
+    display:flex;
+    align-items: center;
+    height: 150px;
+    border: 1px solid black;
+}
+
+.alta { height: 120px; background: #ffd700; }
+.baja { height: 50px; background: #87ceeb; }
+
+/* D. grow */
+.grow-demo {
+    display:flex;
+}
+.grow1 { flex-grow: 1; background:#ffaaaa; }
+.grow2 { flex-grow: 2; background:#aaffaa; }
+.grow3 { flex-grow: 3; background:#59599b; }
+
+/* shrink */
+.shrink-demo {
+    display:flex;
+    width: 200px;
+}
+.shrink1 { flex-shrink:1; width:150px; background:#ffaa77; }
+.shrink2 { flex-shrink:2; width:150px; background:#77ffaa; }
+.shrink3 { flex-shrink:3; width:150px; background:#7777ff; }
+
+/* E. Tarjeta adaptable */
+.tarjeta {
+    display:flex;
+    gap:20px;
+    border:1px solid #2c2a2a;
+    padding:20px;
+    align-items:center;
+    max-width:600px;
+    background-color: #9ec2e5;
+}
+
+.tarjeta img {
+    width:150px;
+}
+
+.botones {
+    display:flex;
+    gap:10px;
+}
+
+button {
+    padding:10px;
+    cursor:pointer;
+}
